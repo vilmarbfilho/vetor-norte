@@ -16,20 +16,20 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@fastify/cookie": "^11.1.5",
-    "@fastify/static": "^10.1.11",
-    "fastify": "^5.12.8",
-    "postgres": "^3.4.9",
-    "tsx": "^4.23.15"
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/static": "^11.0.0",
+    "fastify": "^5.12.10",
+    "postgres": "^3.4.12",
+    "tsx": "^4.23.16"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
-    "@types/react": "^19.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "typescript": "^7.0.2",
-    "vite": "^8.3.8"
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }

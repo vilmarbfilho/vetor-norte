@@ -1,6 +1,6 @@
 # Broker API image. Base = official Playwright image: Chromium + its system libraries, amd64 and arm64.
 # The tag MUST match the "playwright" version in package-lock.json (browser build and library go together).
-FROM mcr.microsoft.com/playwright:v1.65.1-noble
+FROM mcr.microsoft.com/playwright:v1.66.1-noble
 
 WORKDIR /app
 ENV NODE_ENV=production \
